@@ -1,0 +1,14 @@
+{
+  "type": "inventory_black_hole:upgrade",
+  "category": "misc",
+  "pattern": [
+    "I I",
+    " H ",
+    "I I"
+  ],
+  "key": {
+    "I": { "item": "minecraft:iron_ingot" },
+    "H": { "item": "inventory_black_hole:stone_black_hole" }
+  },
+  "result": { "id": "inventory_black_hole:iron_black_hole", "count": 1 }
+}

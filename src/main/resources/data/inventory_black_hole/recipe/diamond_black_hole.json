@@ -1,0 +1,12 @@
+{
+  "type": "inventory_black_hole:upgrade",
+  "category": "misc",
+  "pattern": [
+    "DHD"
+  ],
+  "key": {
+    "D": { "item": "minecraft:diamond" },
+    "H": { "item": "inventory_black_hole:iron_black_hole" }
+  },
+  "result": { "id": "inventory_black_hole:diamond_black_hole", "count": 1 }
+}

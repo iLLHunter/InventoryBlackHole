@@ -1,0 +1,6 @@
+{
+  "type": "inventory_black_hole:smithing_upgrade",
+  "base": { "item": "inventory_black_hole:diamond_black_hole" },
+  "addition": { "item": "minecraft:netherite_ingot" },
+  "result": { "id": "inventory_black_hole:netherite_black_hole", "count": 1 }
+}

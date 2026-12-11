@@ -1,0 +1,26 @@
+/branding export-ignore
+/docs export-ignore
+/tools export-ignore
+/validation export-ignore
+/planning export-ignore
+/research export-ignore
+/test export-ignore
+/tests export-ignore
+/src/test export-ignore
+/src/gameTest export-ignore
+/src/gameTestJei export-ignore
+/src/multiplayerTest export-ignore
+/src/worldLifecycleTest export-ignore
+
+/.gradle export-ignore
+/build export-ignore
+/run export-ignore
+/runs export-ignore
+/out export-ignore
+/.idea export-ignore
+/.vscode export-ignore
+/.agents export-ignore
+/.codex export-ignore
+/AGENTS.md export-ignore
+*.iml export-ignore
+/testkit.toml export-ignore
